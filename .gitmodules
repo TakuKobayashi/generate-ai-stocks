@@ -43,3 +43,6 @@
 [submodule "projects/generate-backup-working-tool-logs"]
 	path = projects/generate-backup-working-tool-logs
 	url = git@github.com:TakuKobayashi/generate-backup-working-tool-logs.git
+[submodule "projects/vibe-forge"]
+	path = projects/vibe-forge
+	url = git@github.com:TakuKobayashi/vibe-forge.git
